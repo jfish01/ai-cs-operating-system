@@ -6,16 +6,18 @@ It is modeled on the system I ran for an $8M book of business and built as a tem
 
 > This repository is a **showcase only**. Screenshots use **sample data**. The working dashboard is not published here. A live walkthrough is available on request.
 
-![Tabs at a glance](screenshots/tabs.png)
+<p align="center">
+  <img src="screenshots/01-focus-today.png" alt="The Focus page: today's meetings, replies, commitments and KPIs in one view" width="100%">
+</p>
 
 ## What's new (December 2026)
-- **My Team.** A manager view of each CSM's book: a team roll-up, a team scorecard, team escalations, 1:1 agendas for each report, team alerts on the Focus tab and a forecast by CSM.
+- **A Windows desktop app.** The dashboard now runs in its own window, with a taskbar icon and Start menu shortcut. See [Desktop app](#desktop-app) below.
+- **A cleaner, more modern look.** A frosted glass header and tab bar, a light page, soft white cards and pill-shaped controls. Less visual noise, same data.
+- **View modes.** Full, Focus and Demo. Focus mode shows only the main cards. Demo mode replaces names and hides personal pages so the dashboard is safe to present. Each mode can be edited page by page.
+- **My Team.** A manager view of each CSM's book: a team roll-up, a team scorecard, team escalations, 1:1 agendas for each report and a forecast by CSM.
 - **My Career.** 1:1s with my manager and skip-level with suggested talking points, a performance review page, a one-click brag doc (PDF) and a learning plan tied to growth areas.
 - **Buying committee mapping.** Every account shows who decides, who is engaged and who is missing, with the best way to reach each person and a coverage score.
-- **Re-thread program.** When usage drops and stakeholder coverage is thin, the dashboard flags the risk and suggests a program to find and re-engage the buyer.
-- **ZoomInfo.** Org charts, verified contacts and company news to fill gaps in stakeholder coverage.
-- **Internal org chart and "who to contact."** Each open issue shows who to contact first inside the company and who to escalate to, with a drafted note.
-- **Easier to use.** Learning mode tooltips explain every tab and metric, and the account panel has a jump bar to move between sections.
+- **Book review.** A one-page summary of the whole book for a manager review: forecast, renewals, top risks, growth, wins and where I need help.
 
 ## What it does
 - **Plans my day.** One ranked list of what needs me today, from email, Teams, support, billing, contracts, news and more, with duplicates merged.
@@ -26,80 +28,70 @@ It is modeled on the system I ran for an $8M book of business and built as a tem
 - **Runs an AI agent.** The agent checks every source, runs set automations, drafts follow-ups and writes daily and weekly reports. Nothing goes to a customer without my approval.
 - **Measures itself.** Play results, health score checks, forecast accuracy and the hours the AI saves.
 
+## Desktop app
+The dashboard also runs as a Windows desktop app (built with Electron), so it lives in its own window instead of a browser tab.
+
+- **Its own window and icon.** A taskbar icon and a Start menu and desktop shortcut, like any other app.
+- **Always the latest build.** The app shows the dashboard file from the project folder. After a rebuild, press F5 to see the changes. No new app build is needed.
+- **One-click agent runs.** Buttons such as **Run Sweep** and the health check start the agent's scripts on the PC directly.
+- **Web links open in my browser.** Gmail drafts and calendar links open in the default browser, where I am already signed in.
+- **Works offline.** Everything runs from local files. The browser version still works too: double-click the dashboard file.
+
 ## Screenshots
 
-### New this month
+### Daily work
 
-| Team roll-up | Team scorecard |
+| Tasks | Account panel |
 |---|---|
-| ![Team roll-up](screenshots/team-rollup.png) | ![Team scorecard](screenshots/team-scorecard.png) |
+| ![Tasks](screenshots/02-tasks.png) | ![Account panel](screenshots/03-account-drawer.png) |
 
-| Team escalations | 1:1 with a report |
+| Accounts overview | Buying committee |
 |---|---|
-| ![Team escalations](screenshots/team-escalations.png) | ![Team 1:1](screenshots/team-1on1.png) |
+| ![Accounts](screenshots/04-accounts.png) | ![Buying committee](screenshots/05-buying-committee.png) |
 
-| Team alerts on Focus | Forecast by CSM |
+### Revenue
+
+| Renewals | Forecast |
 |---|---|
-| ![Team alerts](screenshots/team-alerts.png) | ![Forecast by CSM](screenshots/forecast-by-csm.png) |
+| ![Renewals](screenshots/06-renewals.png) | ![Forecast](screenshots/07-forecast.png) |
 
-| My 1:1 and suggested talking points | Brag doc (PDF) |
+| My KPIs | Book review |
 |---|---|
-| ![1:1](screenshots/one-on-one.png) | ![Brag doc](screenshots/brag-doc.png) |
+| ![My KPIs](screenshots/08-my-kpis.png) | ![Book review](screenshots/09-book-review.png) |
 
-| Performance review | Learning plan |
+### Adoption, playbooks and voice of the customer
+
+| Usage | Onboarding |
 |---|---|
-| ![Performance review](screenshots/perf-review.png) | ![Learning](screenshots/learning.png) |
+| ![Usage](screenshots/10-usage.png) | ![Onboarding](screenshots/11-onboarding.png) |
 
-| Buying committee map | Coverage risk |
+| Playbook action center | Renewal and save plays |
 |---|---|
-| ![Buying committee](screenshots/buying-committee.png) | ![Coverage risk](screenshots/coverage-risk.png) |
+| ![Action center](screenshots/12-playbook-action-center.png) | ![Renewal and save](screenshots/13-renewal-save.png) |
 
-| Re-thread program | ZoomInfo contacts |
+| Support | Data sources and freshness |
 |---|---|
-| ![Re-thread program](screenshots/rethread-program.png) | ![ZoomInfo](screenshots/zoominfo.png) |
+| ![Support](screenshots/14-support.png) | ![Data sources](screenshots/20-data-sources.png) |
 
-| Open issues and who to contact | Internal org chart |
+### Team, career and the agent
+
+| Team overview | Team performance |
 |---|---|
-| ![Open issues](screenshots/org-issues.png) | ![Org chart](screenshots/org-chart.png) |
+| ![Team overview](screenshots/15-team-overview.png) | ![Team performance](screenshots/16-team-performance.png) |
 
-| Ask who to contact | Account panel with jump bar |
+| Performance review | Brag doc (PDF) |
 |---|---|
-| ![Ask](screenshots/org-ask.png) | ![Account panel](screenshots/account-drawer.png) |
+| ![Performance review](screenshots/17-performance-review.png) | ![Brag doc](screenshots/18-brag-doc.png) |
 
-### Core features
-
-| Today's Queue | Triage from every source |
+| AI impact | |
 |---|---|
-| ![Today's Queue](screenshots/todays-queue.png) | ![Triage](screenshots/triage.png) |
-
-| Plan ahead | Weekly manager report |
-|---|---|
-| ![Plan ahead](screenshots/plan-ahead.png) | ![Manager report](screenshots/manager-report.png) |
-
-| Renewal readiness | Predicted churn risk |
-|---|---|
-| ![Renewal readiness](screenshots/renewals-readiness.png) | ![Predicted risk](screenshots/predicted-risk.png) |
-
-| Recovery plans | Customer views |
-|---|---|
-| ![Recovery plans](screenshots/recovery-plans.png) | ![Customer views](screenshots/customer-views.png) |
-
-| Adoption programs | Usage by location |
-|---|---|
-| ![Adoption programs](screenshots/adoption-programs.png) | ![Usage by location](screenshots/usage-by-location.png) |
-
-| Generated QBR deck | AI Impact |
-|---|---|
-| ![QBR deck](screenshots/qbr-deck.png) | ![AI Impact](screenshots/ai-impact.png) |
-
-| The agent: automations and autonomy | Settings |
-|---|---|
-| ![Agent](screenshots/agent-settings.png) | ![Settings](screenshots/settings.png) |
+| ![AI impact](screenshots/19-ai-impact.png) | |
 
 ## How it's built
-- One self-contained web page (plain JavaScript and SVG charts, no frameworks).
+- One self-contained web page (plain JavaScript and SVG charts, no frameworks), plus a Windows desktop app that wraps it.
 - Designed by me: health model, risk rules, plays, KPIs, programs and workflows. Code built with [Claude](https://claude.ai).
-- An AI agent built on Claude Code. Plain code finds what changed, and Claude handles judgment calls through a library of 26 skills.
+- An AI agent built on Claude Code. Plain code finds what changed, and Claude handles judgment calls through a library of skills.
+- A built-in health check and smoke test open every page after each build.
 - Data sources modeled: Salesforce, Gainsight, NetSuite, Pendo, Jira, Gong, Smartsheet, Gmail, Google Calendar, Microsoft Teams, Intercom, PagerDuty, LinkedIn Sales Navigator, DocuSign, ZoomInfo, Google Alerts and Skilljar.
 
 ## About
