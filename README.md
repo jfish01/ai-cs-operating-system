@@ -2,7 +2,7 @@
 
 A Customer Success dashboard I designed and built with Claude. It pulls signals from across the CS stack into one place, ranks what needs attention each day, and helps me act on it: tasks, renewals, adoption programs, QBR decks, recovery plans and reports.
 
-It is modeled on the system I ran for an $8M book of business and built as a template I can tailor to a new team's products, goals and tools.
+It is modeled on the system I ran for an $5M book of business and built as a template I can tailor to a new team's products, goals and tools.
 
 > This repository is a **showcase only**. Screenshots use **sample data**. The working dashboard is not published here. A live walkthrough is available on request.
 
