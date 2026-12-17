@@ -1,49 +1,56 @@
-# CS Dashboard: an AI-powered command hub for Customer Success
+# CS Operating System
 
-A Customer Success dashboard I designed and built with Claude. It pulls signals from across the CS stack into one place, ranks what needs attention each day, and helps me act on it: tasks, renewals, adoption programs, QBR decks, recovery plans and reports.
+**Designed and built by James Fisher.** An AI-run operating system for Customer Success, built with Claude Code.
 
-It is modeled on the system I ran for an $5M book of business and built as a template I can tailor to a new team's products, goals and tools.
+It pulls signals from across the CS stack into one place, ranks what needs attention each day, and runs an AI agent that does the follow-through: drafts, plays, reports and account prep. I approve anything that reaches a customer.
 
-> This repository is a **showcase only**. Screenshots use **sample data**. The working dashboard is not published here. A live walkthrough is available on request.
+It is modeled on the system I ran for a $5M book of business, and built as a template a team can fit to its own products, goals and tools.
+
+> **Showcase only.** The code is private and this system is still in active development. Screenshots use **sample data**. A live walkthrough is available on request.
 
 <p align="center">
-  <img src="screenshots/01-focus-today.png" alt="The Focus page: today's meetings, replies, commitments and KPIs in one view" width="100%">
+  <img src="screenshots/01-focus-today.png" alt="The Today page: meetings, replies, commitments and KPIs in one view" width="100%">
 </p>
 
 ## What's new (December 2026)
-- **A Windows desktop app.** The dashboard now runs in its own window, with a taskbar icon and Start menu shortcut. See [Desktop app](#desktop-app) below.
-- **A cleaner, more modern look.** A frosted glass header and tab bar, a light page, soft white cards and pill-shaped controls. Less visual noise, same data.
-- **View modes.** Full, Focus and Demo. Focus mode shows only the main cards. Demo mode replaces names and hides personal pages so the dashboard is safe to present. Each mode can be edited page by page.
-- **My Team.** A manager view of each CSM's book: a team roll-up, a team scorecard, team escalations, 1:1 agendas for each report and a forecast by CSM.
-- **My Career.** 1:1s with my manager and skip-level with suggested talking points, a performance review page, a one-click brag doc (PDF) and a learning plan tied to growth areas.
-- **Buying committee mapping.** Every account shows who decides, who is engaged and who is missing, with the best way to reach each person and a coverage score.
-- **Book review.** A one-page summary of the whole book for a manager review: forecast, renewals, top risks, growth, wins and where I need help.
+- **A new name.** CS Dashboard is now CS Operating System. It runs a whole CS motion, not just a view of one.
+- **Simpler navigation.** Ten areas that follow the CSM's week: Today, Accounts, Revenue, Health & Adoption, Customer Voice, Automation, Team, Me, Reports and Settings.
+- **Search everything.** One search box finds any page, section, account, task or action.
+- **Edit in place.** Change a play, automation or setting from the page you are on, with a full change history.
+- **One place for onboarding.** New customers, expansions, new locations and new users, with tasks and plans built for each.
+- **Reports page.** Manager report, book review, forecast update, EBR and QBR packs, risk memos and handoff summaries in one spot.
+- **A go-live kit.** A small server that signs people in with company accounts and gives each CSM only their own book.
 
-## What it does
-- **Plans my day.** One ranked list of what needs me today, from email, Teams, support, billing, contracts, news and more, with duplicates merged.
-- **Protects renewals.** Renewal readiness, forecast calls, risk scores, churn prediction and recovery plans.
-- **Grows accounts.** Expansion signals, CSQLs to Sales and add-on launches.
-- **Drives adoption.** Usage by account, location and user, plus targeted adoption programs.
-- **Builds customer-facing work.** QBR decks, mutual action plans and customer views, all approved by me before they are shared.
-- **Runs an AI agent.** The agent checks every source, runs set automations, drafts follow-ups and writes daily and weekly reports. Nothing goes to a customer without my approval.
-- **Measures itself.** Play results, health score checks, forecast accuracy and the hours the AI saves.
+## What it does across the customer lifecycle
+- **Onboard.** Onboarding plans, implementation tracking and time to first value.
+- **Adopt.** Usage by account, location and user, plus targeted adoption programs and training.
+- **Protect renewals.** Renewal readiness, forecast calls, risk scores, churn signals and save plays.
+- **Grow.** Expansion signals, whitespace by product, and qualified leads handed to Sales.
+- **Hear the customer.** Support, NPS, advocacy and buying committee coverage for every account.
+- **Run the week.** One ranked list of what needs me today, with duplicates merged across email, chat, support, billing, contracts and news.
+- **Lead a team.** Team roll-up, scorecard, escalations, 1:1 agendas and a forecast by CSM.
 
-## Desktop app
-The dashboard also runs as a Windows desktop app (built with Electron), so it lives in its own window instead of a browser tab.
+## How the AI works
+- **Code finds, Claude decides.** A plain-code sweep checks every source and works out what changed. Claude only steps in for judgment calls.
+- **A library of skills.** About 30 CS skills, such as renewal prep, meeting briefs, champion change, email triage, health reviews and manager reports.
+- **Rules I control.** Each automation has an on/off switch and an autonomy level, set from the Agent Setup page.
+- **Guardrails first.** The agent runs with read and write access to its own files only. Nothing goes to a customer or a company system without my approval.
+- **Daily and weekly output.** A morning digest, a Monday news brief per account and a Friday manager report, ready for review.
+- **It measures itself.** Play results, health score checks, forecast accuracy and the hours the AI saves.
 
-- **Its own window and icon.** A taskbar icon and a Start menu and desktop shortcut, like any other app.
-- **Always the latest build.** The app shows the dashboard file from the project folder. After a rebuild, press F5 to see the changes. No new app build is needed.
-- **One-click agent runs.** Buttons such as **Run Sweep** and the health check start the agent's scripts on the PC directly.
-- **Web links open in my browser.** Gmail drafts and calendar links open in the default browser, where I am already signed in.
-- **Works offline.** Everything runs from local files. The browser version still works too: double-click the dashboard file.
+## How it's built
+- **Built with Claude Code.** I set the design: health model, risk rules, plays, KPIs, programs and workflows. Claude Code wrote the code, under rules and docs I maintain in the repo.
+- **One web page, no frameworks.** Plain JavaScript and SVG charts. It also runs as a Windows desktop app.
+- **Tested on every build.** A health check and self test open every page after each build, plus a suite of Node tests.
+- **Ready for real data.** Import a book by CSV today. Connectors are modeled for Salesforce, HubSpot, Gainsight, Pendo, Gong, Jira, Smartsheet, NetSuite, ZoomInfo, Slack, Microsoft Teams, Gmail and Google Calendar.
 
 ## Screenshots
 
-### Daily work
+### Today and accounts
 
-| Tasks | Account panel |
+| Today | Account panel |
 |---|---|
-| ![Tasks](screenshots/02-tasks.png) | ![Account panel](screenshots/03-account-drawer.png) |
+| ![Today](screenshots/01-focus-today.png) | ![Account panel](screenshots/03-account-drawer.png) |
 
 | Accounts overview | Buying committee |
 |---|---|
@@ -55,25 +62,31 @@ The dashboard also runs as a Windows desktop app (built with Electron), so it li
 |---|---|
 | ![Renewals](screenshots/06-renewals.png) | ![Forecast](screenshots/07-forecast.png) |
 
-| My KPIs | Book review |
+| Book review | My KPIs |
 |---|---|
-| ![My KPIs](screenshots/08-my-kpis.png) | ![Book review](screenshots/09-book-review.png) |
+| ![Book review](screenshots/09-book-review.png) | ![My KPIs](screenshots/08-my-kpis.png) |
 
-### Adoption, playbooks and voice of the customer
+### Health, onboarding and the customer voice
 
 | Usage | Onboarding |
 |---|---|
 | ![Usage](screenshots/10-usage.png) | ![Onboarding](screenshots/11-onboarding.png) |
 
-| Playbook action center | Renewal and save plays |
-|---|---|
-| ![Action center](screenshots/12-playbook-action-center.png) | ![Renewal and save](screenshots/13-renewal-save.png) |
-
 | Support | Data sources and freshness |
 |---|---|
 | ![Support](screenshots/14-support.png) | ![Data sources](screenshots/20-data-sources.png) |
 
-### Team, career and the agent
+### Automation and the AI agent
+
+| Playbook action center | Renewal and save plays |
+|---|---|
+| ![Action center](screenshots/12-playbook-action-center.png) | ![Renewal and save](screenshots/13-renewal-save.png) |
+
+| AI impact | Tasks |
+|---|---|
+| ![AI impact](screenshots/19-ai-impact.png) | ![Tasks](screenshots/02-tasks.png) |
+
+### Team and me
 
 | Team overview | Team performance |
 |---|---|
@@ -83,20 +96,9 @@ The dashboard also runs as a Windows desktop app (built with Electron), so it li
 |---|---|
 | ![Performance review](screenshots/17-performance-review.png) | ![Brag doc](screenshots/18-brag-doc.png) |
 
-| AI impact | |
-|---|---|
-| ![AI impact](screenshots/19-ai-impact.png) | |
-
-## How it's built
-- One self-contained web page (plain JavaScript and SVG charts, no frameworks), plus a Windows desktop app that wraps it.
-- Designed by me: health model, risk rules, plays, KPIs, programs and workflows. Code built with [Claude](https://claude.ai).
-- An AI agent built on Claude Code. Plain code finds what changed, and Claude handles judgment calls through a library of skills.
-- A built-in health check and smoke test open every page after each build.
-- Data sources modeled: Salesforce, Gainsight, NetSuite, Pendo, Jira, Gong, Smartsheet, Gmail, Google Calendar, Microsoft Teams, Intercom, PagerDuty, LinkedIn Sales Navigator, DocuSign, ZoomInfo, Google Alerts and Skilljar.
-
 ## About
 Built by **James Fisher**: Customer Success, retention, adoption and account growth.
 
-Want to see it live? Reach out on [LinkedIn](https://www.linkedin.com/in/james-m-fisher) for a walkthrough.
+**Want to see it live?** Reach out on [LinkedIn](https://www.linkedin.com/in/james-m-fisher) for a walkthrough of the working system.
 
 © 2026 James Fisher. All rights reserved. See [LICENSE](LICENSE).
