@@ -9,7 +9,7 @@ It is modeled on the system I ran for a $5M book of business, and built as a tem
 > **Showcase only.** The code is private and this system is still in active development. Screenshots use **sample data**. A live walkthrough is available on request.
 
 <p align="center">
-  <img src="screenshots/01-focus-today.png" alt="The Today page: meetings, replies, commitments and KPIs in one view" width="100%">
+  <img src="screenshots/01-today.jpg" alt="The Today page: forecast, risk, quota and the AI checks in one view" width="100%">
 </p>
 
 ## What's new (December 2026)
@@ -46,55 +46,55 @@ It is modeled on the system I ran for a $5M book of business, and built as a tem
 
 ## Screenshots
 
-### Today and accounts
+All screenshots use sample data with Demo mode on, so customer and contact names are replaced.
 
-| Today | Account panel |
-|---|---|
-| ![Today](screenshots/01-focus-today.png) | ![Account panel](screenshots/03-account-drawer.png) |
+### Today
 
-| Accounts overview | Buying committee |
+| Today | Today list, ranked |
 |---|---|
-| ![Accounts](screenshots/04-accounts.png) | ![Buying committee](screenshots/05-buying-committee.png) |
+| ![Today](screenshots/01-today.jpg) | ![Today list](screenshots/02-today-list.jpg) |
+
+### Accounts
+
+| Accounts overview | All accounts |
+|---|---|
+| ![Accounts overview](screenshots/03-accounts.jpg) | ![All accounts](screenshots/04-accounts-list.jpg) |
+
+| Account panel | Buying committee |
+|---|---|
+| ![Account panel](screenshots/05-account-panel.jpg) | ![Buying committee](screenshots/06-buying-committee.jpg) |
 
 ### Revenue
 
 | Renewals | Forecast |
 |---|---|
-| ![Renewals](screenshots/06-renewals.png) | ![Forecast](screenshots/07-forecast.png) |
+| ![Renewals](screenshots/07-renewals.jpg) | ![Forecast](screenshots/08-forecast.jpg) |
 
-| Book review | My KPIs |
+| Expansion |  |
 |---|---|
-| ![Book review](screenshots/09-book-review.png) | ![My KPIs](screenshots/08-my-kpis.png) |
+| ![Expansion](screenshots/09-expansion.jpg) |  |
 
-### Health, onboarding and the customer voice
+### Health and the customer voice
 
-| Usage | Onboarding |
+| Health and adoption | NPS |
 |---|---|
-| ![Usage](screenshots/10-usage.png) | ![Onboarding](screenshots/11-onboarding.png) |
-
-| Support | Data sources and freshness |
-|---|---|
-| ![Support](screenshots/14-support.png) | ![Data sources](screenshots/20-data-sources.png) |
+| ![Health and adoption](screenshots/10-health-adoption.jpg) | ![NPS](screenshots/11-customer-voice.jpg) |
 
 ### Automation and the AI agent
 
-| Playbook action center | Renewal and save plays |
+| Automation advisor | Playbooks |
 |---|---|
-| ![Action center](screenshots/12-playbook-action-center.png) | ![Renewal and save](screenshots/13-renewal-save.png) |
+| ![Automation advisor](screenshots/12-automation-advisor.jpg) | ![Playbooks](screenshots/13-playbooks.jpg) |
 
-| AI impact | Tasks |
+| Action center | Agent setup |
 |---|---|
-| ![AI impact](screenshots/19-ai-impact.png) | ![Tasks](screenshots/02-tasks.png) |
+| ![Action center](screenshots/14-action-center.jpg) | ![Agent setup](screenshots/15-agent-setup.jpg) |
 
-### Team and me
+### Reports and search
 
-| Team overview | Team performance |
+| Reports | Search everything |
 |---|---|
-| ![Team overview](screenshots/15-team-overview.png) | ![Team performance](screenshots/16-team-performance.png) |
-
-| Performance review | Brag doc (PDF) |
-|---|---|
-| ![Performance review](screenshots/17-performance-review.png) | ![Brag doc](screenshots/18-brag-doc.png) |
+| ![Reports](screenshots/16-reports.jpg) | ![Search](screenshots/17-search.jpg) |
 
 ## About
 Built by **James Fisher**: Customer Success, retention, adoption and account growth.
