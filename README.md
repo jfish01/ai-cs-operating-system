@@ -4,7 +4,7 @@
 
 It pulls signals from across the CS stack into one place, ranks what needs attention each day, and runs an AI agent that does the follow-through: drafts, plays, reports and account prep. I approve anything that reaches a customer.
 
-It is modeled on the system I ran for a $5M book of business, and built as a template a team can fit to its own products, goals and tools.
+It is modeled on a $5M (IC) book of business, and built as a template a team can fit to its own products, goals and tools.
 
 > **Showcase only.** The code is private and this system is still in active development. Screenshots use **sample data**. A live walkthrough is available on request.
 
