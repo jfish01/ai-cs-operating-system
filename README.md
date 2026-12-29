@@ -4,9 +4,7 @@
 
 It pulls signals from across the CS stack, ranks what needs attention each day, and runs an AI agent that does the follow-through. I approve anything that reaches a customer. It is modeled on a $5M (IC) book of business and can be fitted to any team's products, goals and tools.
 
-> **Showcase only.** The code is private and still in active development. Screenshots show the **design for the next release**, with **sample data**.
-
-## Screenshots
+> **Showcase only.** The system is built, tested and working. The code is private, and the screenshots use **sample data**.
 
 Select a picture to see it full size.
 
